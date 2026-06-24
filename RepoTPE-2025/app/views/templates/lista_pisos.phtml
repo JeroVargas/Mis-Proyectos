@@ -1,0 +1,34 @@
+<?php require 'app/views/templates/layout/header.phtml' ?>
+<main class="container py-5">
+    <section id="catalogo" class="product-section">
+        <h2 class="mb-3">
+            <?php echo isset($categoria_nombre) ? 'Pisos de ' . htmlspecialchars($categoria_nombre) : 'Catálogo de Pisos'; ?>
+        </h2>
+        <p class="section-description">Explora nuestra selección premium de materiales, incluyendo variedades
+            específicas de mármol y travertino.</p>
+
+        <?php if (empty($pisos)): ?>
+            <div class="alert alert-info text-center" role="alert">
+                No hay pisos cargados en esta categoría.
+            </div>
+        <?php else: ?>
+            <div class="card-grid">
+                <?php foreach ($pisos as $piso): ?>
+                    <div class="item-card">
+                        <div class="item-card-content">
+                            <h3><?= htmlspecialchars($piso->tipo_variante) ?></h3>
+                            <p><strong>Categoría:</strong> <?= htmlspecialchars($piso->categoria) ?></p>
+                            <p><strong>Origen:</strong> <?= htmlspecialchars($piso->origen) ?></p>
+                            <p><strong>Acabados:</strong> <?= htmlspecialchars($piso->acabados_comunes) ?></p>
+                        </div>
+                        <div class="item-card-footer">
+                            <a href="detalle_piso/<?= $piso->id ?>">Ver más detalles →</a>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+    </section>
+</main>
+
+<?php require 'app/views/templates/layout/footer.phtml' ?>
