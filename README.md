@@ -1,14 +1,26 @@
-Mis Proyectos
+# 🚀 Mis Proyectos
 
-Bienvenidos a mi repositorio, donde se presentan dos de mis proyectos personales:
+Bienvenidos a mi repositorio. En este espacio presento algunos de mis proyectos de desarrollo web, donde aplico conceptos de programación, diseño y gestión de datos.
 
-Tienda de Perfumes
+## 🌸 Tienda de Perfumes
 
-Este proyecto es una tienda online de perfumes. Permite a los usuarios explorar fragancias, ver detalles de cada producto, y conocer las características de cada aroma.
-El objetivo fue crear un CRUD completo, donde el usuario pueda crear, editar y eliminar perfumes, todo bajo un sistema con usuario y contraseña específico.
+Proyecto de una tienda online orientada a la gestión y visualización de perfumes. Cuenta con un catálogo de productos, información sobre sus características y un panel de administración que permite **crear, editar y eliminar perfumes**.
 
-Tienda de Pisos
+El sistema también incorpora **autenticación de usuarios** para controlar el acceso a las funciones de administración.
 
-Este otro proyecto es una tienda dedicada a la venta de pisos y revestimientos. Incluye un catálogo de productos, descripciones detalladas, y un sistema de CRUD, donde los usuarios pueden crear, editar y eliminar pisos, también con un control de usuario y contraseña.
+## 🏠 Tienda de Pisos
 
-Ambos proyectos fueron desarrollados con HTML, CSS, JavaScript y PHP, siguiendo el patrón MVC y utilizando MySQL en el backend.
+Proyecto de una tienda online dedicada a la venta de pisos y revestimientos. Incluye un catálogo de productos con sus respectivas descripciones y funcionalidades para **crear, editar y eliminar pisos** desde el sistema de administración.
+
+Al igual que el proyecto anterior, cuenta con **autenticación de usuarios** para gestionar el acceso.
+
+## 🛠️ Tecnologías utilizadas
+
+* HTML
+* CSS
+* JavaScript
+* PHP
+* MySQL
+* Arquitectura MVC
+
+Ambos proyectos fueron desarrollados como parte de mi práctica en **desarrollo web**, trabajando tanto en la interfaz como en la lógica del sistema y la gestión de datos.
