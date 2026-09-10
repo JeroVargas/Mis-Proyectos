@@ -41,7 +41,7 @@ La entidad **usuarios** almacena las credenciales de acceso (`email`, `password`
 ### Pasos
 1. Clonar o copiar el repositorio dentro de la carpeta `htdocs` de XAMPP.
 2. Iniciar los servicios de Apache y MySQL desde el Panel de Control de XAMPP.
-3. Acceder desde el navegador a la URL del proyecto: `http://localhost/PerfumeTPE/` (o reemplazar por el nombre asignado a la carpeta del repositorio).
+3. Acceder desde el navegador a la URL del proyecto: `http://localhost/Mis-Proyectos/PerfumeTPE/listaPerfumes` (o reemplazar por el nombre asignado a la carpeta del repositorio).
 
 > **Importante (Auto-Deploy):** No es necesario importar ningún archivo `.sql` manualmente. La base de datos se creará automáticamente, generará la estructura de tablas (`categorias`, `perfume`, `usuarios`) e inyectará los datos iniciales y el administrador de prueba en el primer acceso a la página. Si se requiere modificar el host o las credenciales, editar las constantes en `config.php`.
 
